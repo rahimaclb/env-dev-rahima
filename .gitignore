@@ -3,3 +3,6 @@
 
 # Fichiers crées par windows quand on copie un fichier téléchargeé dans Unbuntu
 *:Zone.Identifier
+
+# Secrets : ne jamais les envoyer sur GitHub 
+.env 
