@@ -54,9 +54,11 @@ Environnement de développement de Rahima COULIBALY – B1 DEV, IFRAN.
 
 ## Vérification
 
-Lancer `./scripts/verifier.sh` dans Ubuntu.
+1. Lancer `./scripts/verifier.sh` dans Ubuntu.
 
-Résultat attendu : une version pour Ubuntu, Git, Node.js, npm et `tree`.
+2. Résultat attendu : une version pour Ubuntu, Git, Node.js, npm et `tree`.
+
+3. Lancez `./scripts/verifier.sh` pour vérifier les réponses du serveur, les ports en écoute, la version de Python et l'accès à GitHub (HTTP/2 200).
 
 
 ## Contenu du dossier
