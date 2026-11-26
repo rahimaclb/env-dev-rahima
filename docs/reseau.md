@@ -42,3 +42,23 @@ Quand je tape `https://github.com` dans mon navigateur :
 | 301  | Moved Permanently     | La page a été déplacée définitivement vers une autre adresse. Le navigateur est redirigé. | Une ancienne adresse redirige vers la nouvelle adresse de la page. |
 | 404  | Not Found             | Le serveur ne trouve pas la page ou la ressource demandée.                                | Une page inexistante ou une URL mal écrite.                        |
 | 500  | Internal Server Error | Une erreur interne empêche le serveur de traiter la requête.                              | Pas vu.                                                            |
+
+## Les ports 
+ 
+| Port | Service | Exemple d'URL | 
+| ---- | ------- | ------------- | 
+| 80   | …       | …             | 
+| 443  | …       | …             | 
+| 8000 | …       | …             | 
+ 
+## Diagnostiquer une erreur 
+ 
+Les 4 questions, dans l'ordre : 
+ 
+1. Le nom est-il trouvé ? → `nslookup <nom>` 
+2. … 
+3. … 
+4. … 
+ 
+### Exemple : une panne que j'ai réparée 
+ - **Symptôme :** … - **Étape :** … - **Cause :** … - **Correction :** … - **Vérification :** … 
